@@ -1,0 +1,39 @@
+.page {
+  padding: 25px;
+}
+
+input, select {
+  padding: 10px;
+  margin: 10px;
+}
+
+.table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.table th, .table td {
+  padding: 12px;
+  border-bottom: 1px solid #1f2937;
+}
+
+.table td:nth-child(3) {
+  font-weight: bold;
+}
+.delete-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ef4444;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}

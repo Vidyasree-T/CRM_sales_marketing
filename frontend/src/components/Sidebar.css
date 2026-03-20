@@ -1,0 +1,53 @@
+/* Sidebar Container */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: #020617;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Logo */
+.logo {
+  margin-bottom: 30px;
+  color: #60a5fa;
+  font-size: 22px;
+}
+
+/* Menu */
+.menu {
+  list-style: none;        /* 🔥 REMOVE BULLETS */
+  padding: 0;
+  margin: 0;
+}
+
+/* Menu Items */
+.menu li {
+  position: relative;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Active item */
+.menu li.active {
+  background: #1e293b;
+  font-weight: bold;
+}
+
+/* 🔥 WHITE LINE (VISIBLE FIX) */
+.menu li.active::before {
+  content: "";
+  position: absolute;
+  left: 0;          /* 👈 FIXED */
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background: white;
+  border-radius: 0 4px 4px 0;
+}
+
